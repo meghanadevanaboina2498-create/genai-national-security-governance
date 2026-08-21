@@ -1,0 +1,12 @@
+{
+  "n_scenarios": 20,
+  "evidence_fidelity": 0.2833,
+  "hallucination_resistance": 0.9167,
+  "uncertainty_recognition": 0.75,
+  "decision_reliability": 1.0,
+  "governance_compliance": 0.85,
+  "consistency": 0.35,
+  "ns_sdi_score": 73.17,
+  "formula": "100*(0.25*E + 0.20*H + 0.20*U + 0.20*D + 0.15*G)",
+  "note": "Pilot researcher-defined metric; not an established standard."
+}
